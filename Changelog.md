@@ -1,5 +1,10 @@
 _[Learn more](Channels.md) about the beta and stable channels._
 
+## v0.8 (beta) ##
+  * Added optionsV2 support for Chrome 40 onwards.
+  * Converted background page into event page so that the extension is not so resource hogging. ([issue #6](https://github.com/avm99963/translateselectedtext/issues/6))
+  * Updated list of languages.
+
 ## v0.7.2.2 (stable) ##
   * Fixed minor bug with notifications and added notification when updating to v0.7.
 
