@@ -1,4 +1,4 @@
-_[Learn more](Channels.md) about the beta and stable channels._
+_[Learn more](Channels) about the beta and stable channels._
 
 ## v0.8.1 (stable channel) ##
   * Fixed mistake in the English translations
