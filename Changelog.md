@@ -1,6 +1,6 @@
 _[Learn more](Channels.md) about the beta and stable channels._
 
-## v0.8.1 (deployed to the 5% of users in the stable channel) ##
+## v0.8.1 (stable channel) ##
   * Fixed mistake in the English translations
 
 ## v0.8 ##
