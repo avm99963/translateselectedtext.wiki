@@ -1,5 +1,9 @@
 _[Learn more](Channels) about the beta and stable channels._
 
+## v0.8.2 (beta channel) ##
+  * Fixed regression: there was only one option for Chinese, but in this version it has been fixed and Simplified Chinese and Traditional Chinese options are available again.
+  * French translation added. I would like to thank very much **M. de Morangies**, who translated the entire UI to French!
+
 ## v0.8.1 (stable channel) ##
   * Fixed mistake in the English translations
 
