@@ -7,6 +7,8 @@ It's the default channel. As the name says, it is stable, which means that the e
 Before passing onto the stable channel, each version first is uploaded to the beta channel so beta testers can use the app, and bugs can be discovered before the version is published to the stable channel. Therefore, if you use this channel, you may come across bugs and you may find the extension unusable at all, although you will be able to test and use the new functions before anybody else.
 
 ## Load from source ##
+_This section is outdated and will not work. I will update it in the future._
+
 Apart from the stable and beta versions uploaded to the Chrome Web Store, you can always download the source code and load the source code of the extension into Chrome to test the latest of the latest. To do so, follow the following steps:
 
   1. Get a local copy of the source code by [downloading](https://github.com/avm99963/translateselectedtext/archive/master.zip) a .zip archive and extracting it or run this Git command: `git clone https://github.com/avm99963/translateselectedtext.git`
