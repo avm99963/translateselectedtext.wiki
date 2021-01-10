@@ -1,5 +1,8 @@
 _[Learn more](Channels) about the beta and stable channels._
 
+## Newer versions ##
+The newer versions changelogs can be found in the GitHub repo [releases page](https://github.com/avm99963/translateselectedtext/releases).
+
 ## v0.8.2 (beta channel) ##
   * Fixed regression: there was only one option for Chinese, but in this version it has been fixed and Simplified Chinese and Traditional Chinese options are available again.
   * French translation added. I would like to thank very much **M. de Morangies**, who translated the entire UI to French!
